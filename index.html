@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Loading...</title>
+    <script type="text/javascript">
+        
+        // ↓↓↓↓↓↓【ここにあなたのGoogleフォームURLを8つ入力】↓↓↓↓↓↓
+
+        var formURLs = [
+            "https://docs.google.com/forms/d/e/1FAIpQLSeH8qCG0Ght_tQ0n92zTr2XXNJvY9BgdyzxsosAd91yylJO9w/viewform?usp=sharing&ouid=101828778622788819008",  // 1番目のフォーム
+            "https://docs.google.com/forms/d/e/1FAIpQLSfYfF0ESusJ9mLJHg_2o6KzFgT9YXMR0Cxy5zskQWwkRN6R0Q/viewform?usp=header",  // 2番目のフォーム
+            "https://docs.google.com/forms/d/e/1FAIpQLSdVdFelQF1h66-oMnP9okiVtDcxqcDo4LKiZqEIOgc6voM-1g/viewform?usp=header",  // 3番目のフォーム
+            "https://docs.google.com/forms/d/e/1FAIpQLSekoxePbmkzX1CXzCLgqurYXUo_rzBj9CskENc0yozxHu6jAw/viewform?usp=header",  // 4番目のフォーム
+            "https://docs.google.com/forms/d/e/1FAIpQLSfUFXDdh2pOFHl1kcNE-4utmIksFHw0Z2iuAL95iYQVzOhEew/viewform?usp=header",  // 5番目のフォーム
+            "https://docs.google.com/forms/d/e/1FAIpQLScUsMifuYIuagV64sLgdwdIFYDqVrzITAIjxN6PHNBM8Ng35g/viewform?usp=header",  // 6番目のフォーム
+            "https://docs.google.com/forms/d/e/1FAIpQLSdr0dkUv-ecwmzrVGBIa-WU7L9abbVEX7-O_DOGC5nHbGi2dg/viewform?usp=header",  // 7番目のフォーム
+            "https://docs.google.com/forms/d/e/1FAIpQLSfnDCiTwGjbjlnsbVrc6ifAxFVGtWVSin1lGi8hZkKRT1RDvA/viewform?usp=header"   // 8番目のフォーム
+        ];
+        
+        // ↑↑↑↑↑↑【ここまで】↑↑↑↑↑↑
+
+        // ページが読み込まれた瞬間に実行されます
+        window.onload = function() {
+            // 0から7までのランダムな整数を生成
+            var index = Math.floor(Math.random() * formURLs.length);
+            
+            // 選ばれたURLに即座に移動（リダイレクト）
+            // 履歴に残さない 'replace' を使用することで、ブラウザの「戻る」ボタンでの再抽選を防ぎます
+            window.location.replace(formURLs[index]);
+        };
+    </script>
+</head>
+<body>
+    </body>
+</html>
